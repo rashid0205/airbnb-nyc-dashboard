@@ -3,7 +3,7 @@
 This repository contains a Tableau dashboard analyzing the Airbnb dataset for New York City (2019).  
 
 ## 🔗 Interactive Dashboard  
-[👉 View on Tableau Public](https://public.tableau.com/app/profile/rashid.nuraliyev/viz/AirbnbNewYorkCity2019Dashboard/https://public.tableau.com/app/profile/rashid.nuraliev/viz/AirbnbNewYork2019Dashboard/Dashboard1?publish=yes)  
+/https://public.tableau.com/app/profile/rashid.nuraliev/viz/AirbnbNewYork2019Dashboard/Dashboard1?publish=yes)  
 
 ## 📊 Insights  
 - Average prices by neighbourhood group  
